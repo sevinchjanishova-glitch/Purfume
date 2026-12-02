@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f3ed">
+  <title>AURA — Өзгөчө жыттар дүйнөсү</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    AURA — Ар бир жыттын өз тарыхы бар
+  </div>
+
+  <header class="header">
+    <a href="#home" class="logo">AURA<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Меню">☰</button>
+
+    <nav class="navbar" id="navbar">
+      <a href="#home">Башкы бет</a>
+      <a href="#about">Биз жөнүндө</a>
+      <a href="#products">Атырлар</a>
+      <a href="#contact">Байланыш</a>
+    </nav>
+
+    <button class="cart-button" id="cartButton">
+      ♡ Себет <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content reveal">
+        <span class="eyebrow">АТЫРЛАРДЫН ЖАҢЫ ДҮЙНӨСҮ</span>
+        <h1>Жытыӊыз —<br><em>сиздин кол тамгаңыз.</em></h1>
+        <p>
+          Өзүңүздүн кайталангыс стилиңизди өзгөчө жыттар
+          менен толуктаңыз. Ар бир көз ирмемге өзгөчө маанай.
+        </p>
+        <a href="#products" class="main-button">Коллекцияны көрүү <span>↗</span></a>
+
+        <div class="hero-note">
+          <span>01 / 04</span>
+          <span>ӨЗГӨЧӨ ЖЫТ. ӨЗГӨЧӨ СЕЗИМ.</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-circle"></div>
+        <img
+          src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1000"
+          alt="AURA атыры"
+        >
+        <div class="image-caption">
+          <span>THE ART OF PERFUME</span>
+          <span>EST. 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>ӨЗГӨЧӨ ЖЫТ</span> ✦
+        <span>ӨЗГӨЧӨ СТИЛЬ</span> ✦
+        <span>ӨЗГӨЧӨ СЕЗИМ</span> ✦
+        <span>ӨЗГӨЧӨ ЖЫТ</span> ✦
+        <span>ӨЗГӨЧӨ СТИЛЬ</span> ✦
+        <span>ӨЗГӨЧӨ СЕЗИМ</span> ✦
+      </div>
+    </div>
+
+    <section class="about section" id="about">
+      <div class="about-image reveal">
+        <img
+          src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=900"
+          alt="Атыр коллекциясы"
+        >
+        <span class="image-label">AURA COLLECTION</span>
+      </div>
+
+      <div class="about-content reveal">
+        <span class="eyebrow">БИЗ ЖӨНҮНДӨ</span>
+        <h2>Сезимдерди ойготкон <em>искусство.</em></h2>
+        <p>
+          AURA — бул жөн гана атырлар дүкөнү эмес.
+          Бул ар бир адамдын өзгөчөлүгүн ачкан,
+          эстен кеткис жыттардын дүйнөсү.
+        </p>
+        <p>
+          Биз сиз үчүн назик, жагымдуу жана өзгөчө
+          композицияларды бир жерге топтодук.
+        </p>
+        <a href="#products" class="text-link">Биздин коллекция →</a>
+      </div>
+    </section>
+
+    <section class="products section" id="products">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">СИЗ ҮЧҮН ТАНДАЛГАН</span>
+          <h2>Биздин <em>коллекция</em></h2>
+        </div>
+        <p>Өзүңүзгө ылайыктуу жытты табыңыз.</p>
+      </div>
+
+      <div class="catalog-tools">
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="all">Баары</button>
+          <button class="filter" data-category="women">Айымдар үчүн</button>
+          <button class="filter" data-category="men">Эркектер үчүн</button>
+          <button class="filter" data-category="unisex">Универсалдуу</button>
+        </div>
+
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Атыр издөө..."
+          aria-label="Атыр издөө"
+        >
+      </div>
+
+      <div class="product-list" id="productList"></div>
+    </section>
+
+    <section class="feature">
+      <div class="feature-content reveal">
+        <span class="eyebrow">AURA EXPERIENCE</span>
+        <h2>Жөнөкөйлүктүн артында<br><em>улуу сулуулук бар.</em></h2>
+        <p>Өзүңүздү өзгөчө сезүүгө мүмкүнчүлүк бериңиз.</p>
+        <a href="#products" class="light-button">Азыр тандоо ↗</a>
+      </div>
+    </section>
+
+    <section class="benefits section">
+      <div class="benefit reveal">
+        <span>✧</span>
+        <h3>Сапат</h3>
+        <p>Ар бир тандоого өзгөчө көңүл бурабыз.</p>
+      </div>
+      <div class="benefit reveal">
+        <span>◇</span>
+        <h3>Өзгөчөлүк</h3>
+        <p>Ар кандай табитке ылайык коллекция.</p>
+      </div>
+      <div class="benefit reveal">
+        <span>♡</span>
+        <h3>Камкордук</h3>
+        <p>Сиздин тандооңуз биз үчүн маанилүү.</p>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <span class="eyebrow">БАЙЛАНЫШ</span>
+      <h2>Сиздин жытыӊызды <em>бирге табалы.</em></h2>
+      <p>Суроолоруңуз болсо, бизге кайрылыңыз.</p>
+      <a href="mailto:info@aura.kg" class="main-button">Бизге кат жазыңыз ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">AURA<span>.</span></a>
+    <p>Өзгөчө жыттар дүйнөсү.</p>
+    <p>© 2026 AURA. Бардык укуктар корголгон.</p>
+  </footer>
+
+  <!-- Себет -->
+  <div class="overlay" id="cartOverlay">
+    <div class="cart-panel">
+      <div class="panel-heading">
+        <h2>Сиздин себетиңиз</h2>
+        <button class="close-button" id="closeCart">×</button>
+      </div>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="cart-bottom">
+        <div class="total-row">
+          <span>Жалпы сумма:</span>
+          <strong id="cartTotal">0 сом</strong>
+        </div>
+        <button class="main-button checkout-button" id="checkoutButton">
+          Заказ берүү
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
